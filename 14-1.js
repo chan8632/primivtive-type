@@ -1,0 +1,22 @@
+// 배송비 데이터 정의
+var shippingCosts = {
+    US: 10,
+    EU: 15,
+    ASIA: 20,
+    AFRICA: 25,
+};
+// 배송비 계산 함수 작성
+function calculateShippingCost(region, costs) {
+    // 여기에 구현
+    // 정답 코드
+    if (!(region in costs)) {
+        throw new Error("해당 타입이 없다" + region);
+    }
+    return costs[region];
+}
+// 테스트 코드
+console.log(calculateShippingCost("US", shippingCosts)); // 10
+console.log(calculateShippingCost("EU", shippingCosts)); // 15
+console.log(calculateShippingCost("ASIA", shippingCosts)); // 20
+console.log(calculateShippingCost("AFRICA", shippingCosts)); // 25
+// console.log(calculateShippingCost("AUSTRALIA", shippingCosts)); // 에러 발생
